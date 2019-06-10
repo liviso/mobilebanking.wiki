@@ -1,0 +1,1 @@
+Constraint Layout es el componente por defecto en Android Studio.
