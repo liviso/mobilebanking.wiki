@@ -15,6 +15,11 @@ https://square.github.io/retrofit/
      `implementation 'com.squareup.retrofit2:converter-gson'`
   `}`
 
+3.- Agregar la librería que nos permite utilizar GSON con Retrofit
+
+ ` dependencies {`
+     `implementation 'com.squareup.retrofit2:converter-gson'`
+  `}`
 
 https://developer.android.com/jetpack/docs/guide?hl=es-419
 
