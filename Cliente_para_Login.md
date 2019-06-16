@@ -33,3 +33,7 @@ https://logincurso.herokuapp.com/swagger-ui.html
   "userId": "string"
 }`
 
+http://www.jsonschema2pojo.org/
+
+![](https://snag.gy/ClZ9Jd.jpg)
+
