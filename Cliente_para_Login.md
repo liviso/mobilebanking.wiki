@@ -37,4 +37,5 @@ https://logincurso.herokuapp.com/swagger-ui.html
 
 5.- Generar el POJO a partir del json de respuesta de login
 
+6.- Definición del servicio de Retrofit
 
