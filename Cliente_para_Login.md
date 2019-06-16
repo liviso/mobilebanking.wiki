@@ -12,6 +12,7 @@ https://square.github.io/retrofit/
 
   `dependencies {`
      `implementation 'com.google.code.gson:gson:2.8.5'`
+     `implementation 'com.squareup.retrofit2:converter-gson'`
   `}`
 
 
