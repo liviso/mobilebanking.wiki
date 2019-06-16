@@ -26,7 +26,7 @@ https://developer.android.com/jetpack/docs/guide?hl=es-419
 
 https://logincurso.herokuapp.com/swagger-ui.html
 
-4.- Generar el POJO a partir del json
+4.- Generar el POJO a partir del json para el Login
 
 `{
   "password": "string",
@@ -36,4 +36,7 @@ https://logincurso.herokuapp.com/swagger-ui.html
 http://www.jsonschema2pojo.org/
 
 ![](https://snag.gy/ClZ9Jd.jpg)
+
+5.- Generar el POJO a partir del json de respuesta de login
+
 
