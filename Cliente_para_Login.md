@@ -40,16 +40,12 @@ https://logincurso.herokuapp.com/swagger-ui.html
 6.- Definición del servicio de Login con Retrofit
 
 `package com.certificatic.mobilebanking.client;
-
 import com.certificatic.mobilebanking.model.RequestLogin;
 import com.certificatic.mobilebanking.model.User;
-
 import retrofit2.Call;
 import retrofit2.http.Body;
 import retrofit2.http.POST;
-
 public interface LoginService {
-
     @POST("/api/v1/login")
     Call<User>doLogin(@Body RequestLogin requestLogin);
 }
