@@ -3,6 +3,7 @@ Retrofit
 https://square.github.io/retrofit/
 
 1.- Agregar librería de retrofit a build.gradle
+
    ` implementation 'com.squareup.retrofit2:retrofit:2.6.0'`
 
 2.- Para la conversion de la respuesta del servidor a objetos Java para gestionar las entidades de la API necesitamos agregar la librería GSON.
