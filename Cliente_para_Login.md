@@ -40,7 +40,7 @@ https://logincurso.herokuapp.com/swagger-ui.html
 6.- Definición del servicio de Login con Retrofit
 
 ``` java
-package com.certificatic.mobilebanking.client;
+package com.certificatic.mobilebanking.retrofit;
 
 import com.certificatic.mobilebanking.model.RequestLogin;
 import com.certificatic.mobilebanking.model.User;
@@ -58,3 +58,73 @@ public interface LoginService {
 
 7.- Creación de Singleton para la conexión con Retrofit
 
+``` java
+package com.certificatic.mobilebanking.retrofit;
+
+import com.certificatic.mobilebanking.common.Constants;
+
+import retrofit2.Retrofit;
+import retrofit2.converter.gson.GsonConverterFactory;
+
+public class LoginClient {
+    private static LoginClient instance = null;
+
+    private LoginService loginService;
+    private Retrofit retrofit;
+
+    public LoginClient() {
+        retrofit = new Retrofit.Builder()
+                .baseUrl(Constants.API_LOGIN_BASE_URL)
+                .addConverterFactory(GsonConverterFactory.create())
+                .build();
+
+        loginService = retrofit.create(LoginService.class);
+    }
+
+    public static LoginClient getInstance() {
+        if (instance == null) {
+            instance = new LoginClient();
+        }
+        return instance;
+    }
+
+    public LoginService getLoginService() {
+        return loginService;
+    }
+
+}
+
+```
+
+8.- Create the GlobalContext class
+
+``` java
+package com.certificatic.mobilebanking.common;
+
+import android.app.Application;
+import android.content.Context;
+
+public class GlobalContext extends Application{
+
+    private static GlobalContext instance;
+
+    public static GlobalContext getInstance(){
+        return instance;
+    }
+
+    public static Context getContext(){
+        return instance;
+    }
+
+    @Override
+    public void onCreate() {
+        instance=this;
+        super.onCreate();
+    }
+}
+
+```
+
+Add GlobalContext in AndroidManifest.xml
+
+9.- 
