@@ -24,5 +24,12 @@ https://developer.android.com/jetpack/docs/guide?hl=es-419
 
 ### Creación de POJO para el Login
 
+https://logincurso.herokuapp.com/swagger-ui.html
 
+4.- Generar el POJO a partir del json
+
+`{
+  "password": "string",
+  "userId": "string"
+}`
 
