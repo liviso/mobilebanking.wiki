@@ -195,7 +195,7 @@ public interface ClientService {
     @GET("/api/v1/cliente")
     Call  <List<ClientResponse>> getClients();
 }
-
+```
 9.- Crear el  CustomerClient
 ```java
 package com.certificatic.mobilebanking.retrofit;
