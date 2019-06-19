@@ -31,3 +31,7 @@ https://material.io/tools/color/#!/?view.left=0&view.right=1&primary.color=d11b1
 11.- Correr la aplicación en el emulador.
 
 <img src="https://snag.gy/ryHG9j.jpg" width="300">
+
+Documentación
+
+https://developer.android.com/training/multiscreen/screensizes?hl=es-419
