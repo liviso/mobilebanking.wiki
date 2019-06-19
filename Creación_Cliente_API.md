@@ -326,3 +326,16 @@ public class ClientActivity extends AppCompatActivity {
 ```
 
 11.- Ahora necesitamos eliminar las Cards ¿Qué necesitamos hacer?
+
+12.- Agregar un Vector Asset para el icono de eliminar.
+13.- Remover el item desde el ClientAdapter
+
+``` java
+ holder.removeItem.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+            clients.remove(position);
+                notifyDataSetChanged();
+            }
+        });
+```
