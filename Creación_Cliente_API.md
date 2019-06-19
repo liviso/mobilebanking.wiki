@@ -324,3 +324,5 @@ public class ClientActivity extends AppCompatActivity {
 }
 
 ```
+
+11.- Ahora necesitamos eliminar las Cards ¿Qué necesitamos hacer?
