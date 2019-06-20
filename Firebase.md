@@ -1,4 +1,12 @@
 1.- Ingresar a firebase https://firebase.google.com/
 ![](https://snag.gy/uT9lIH.jpg)
 2.- 
-![](https://snag.gy/iBZawA.jpg)
+![](https://snag.gy/59GU3K.jpg)
+3.- 
+![](https://snag.gy/T1K9F7.jpg)
+4.-
+![](https://snag.gy/jVCY0L.jpg)
+5.-
+![](https://snag.gy/rLJK5x.jpg)
+6.- Cambiar la vista a Project, pegar el archivo .json a nivel de app
+![](https://snag.gy/uscNJ5.jpg)
