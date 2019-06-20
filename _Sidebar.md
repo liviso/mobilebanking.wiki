@@ -14,6 +14,7 @@
 ### Generación de APK
 * [Genera el apk de tu app](./Apk)
 ### Firebase (Quality)
+* [Configuración con Firebase] (./Firebase)
 * [Crashlytics](./Crashlytics)
 * [Performance](./Performance)
 * [Test Labs](./Test)
