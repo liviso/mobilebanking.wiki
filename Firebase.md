@@ -12,7 +12,9 @@
 ![](https://snag.gy/uscNJ5.jpg)
 7.- Pulsar el botón continuar en la pagina de firebase
 ![](https://snag.gy/wQH4NJ.jpg)
-8.- Agregar las dependencias solicitadas en el archivo gradle
+8.- Agregar las dependencias solicitadas en el archivo gradle del proyecto
 ![](https://snag.gy/8IFRPA.jpg)
-
+9.- Agregar las dependencias solicitadas en el archivo gradle de la aplicación
 ![](https://snag.gy/k03Y4d.jpg)
+
+10.- Dar finalizar en la página de firebase.
