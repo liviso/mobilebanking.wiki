@@ -10,3 +10,9 @@
 ![](https://snag.gy/rLJK5x.jpg)
 6.- Cambiar la vista a Project, pegar el archivo .json a nivel de app
 ![](https://snag.gy/uscNJ5.jpg)
+7.- Pulsar el botón continuar en la pagina de firebase
+![](https://snag.gy/wQH4NJ.jpg)
+8.- Agregar las dependencias solicitadas en el archivo gradle
+![](https://snag.gy/8IFRPA.jpg)
+
+![](https://snag.gy/k03Y4d.jpg)
