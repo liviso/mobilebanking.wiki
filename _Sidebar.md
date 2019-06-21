@@ -1,15 +1,16 @@
 ### Entorno de Desarrollo
 * [Instalación en Windows](./instalacion_windows#Instalacion_en_Windows)
 * [Instalación en Mac](./instalacion_mac#Instalacion_en_Mac)
-### Consumo de API's
+### Introducción
 * [Creación de Proyecto Android](./Creación_de_Proyecto)
 * [Estructura de un proyecto Android](./Estructura_de_un_proyecto_Android)
 * [Introducción a Gradle](./Introducción_a_Gradle)
 * [Creación de Login](./Login)
 * [Ciclos de vida de una Actividad](./Actividades_Ciclos_de_Vida)
-## Creación del cliente para el Login 
+### Consumo de API's
 * [GET Clientes](./Cliente_para_Login)
 * [POST Agregar Clientes](./Add_Client)
+* [DELETE Eliminar Clientes](./Remove_Client)
 * [Creación de Logout MobileBanking](./Logout)
 * [Creación del Cliente para Cards](./Creación_Cliente_API)
 ### Prueba tu App
