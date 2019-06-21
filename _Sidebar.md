@@ -7,7 +7,9 @@
 * [Introducción a Gradle](./Introducción_a_Gradle)
 * [Creación de Login](./Login)
 * [Ciclos de vida de una Actividad](./Actividades_Ciclos_de_Vida)
-* [Creación del cliente para el Lógin](./Cliente_para_Login)
+* [Creación del cliente para el Login 
+* [GET Clientes](./Cliente_para_Login)
+* [GET Eliminar Clientes](./Remove_Client)
 * [Creación de Logout MobileBanking](./Logout)
 * [Creación del Cliente para Cards](./Creación_Cliente_API)
 ### Prueba tu App
