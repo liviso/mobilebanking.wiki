@@ -22,3 +22,17 @@
 ```
 4.- Nuestra app se visualiza de la siguiente forma:
 ![](https://snag.gy/wOjWov.jpg)
+
+5.- Ahora necesitamos lanzar acciones para nuestros MenuItems. Hacer override al método onOptionsItemSelected(MenuItem) en ClientActivity:
+``` java
+ @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        switch(item.getItemId()){
+            case R.id.menuLogout:
+                Intent intent= new Intent(this, MainActivity.class);
+                startActivity(intent);
+                finish();
+        }
+        return super.onOptionsItemSelected(item);
+    }
+```
