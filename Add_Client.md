@@ -175,7 +175,7 @@ public interface ClientService {
 }
 
 ```
-4.- Crear un método privado para agregar un nuevo cliente.
+4.- Crear un método publico para agregar un nuevo cliente.
 ```java
 private void addClient(View view)
     {
