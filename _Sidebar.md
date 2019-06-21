@@ -17,5 +17,4 @@
 ### Firebase (Quality)
 * [Configuración con Firebase](./Firebase)
 * [Crashlytics](./Crashlytics)
-* [Performance](./Performance)
 * [Test Labs](./Test)
