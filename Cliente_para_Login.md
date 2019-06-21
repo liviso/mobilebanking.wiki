@@ -26,18 +26,15 @@ https://developer.android.com/jetpack/docs/guide?hl=es-419
 
 https://logincurso.herokuapp.com/swagger-ui.html
 
-4.- Generar el POJO a partir del json para el Login (http://www.jsonschema2pojo.org/)
+4.- Generar el POJO a partir del json para el Login 
 
 `{
   "password": "string",
   "userId": "string"
 }`
 
-![](https://snag.gy/ClZ9Jd.jpg)
 
-5.- Generar el POJO a partir del json de respuesta de login
-
-6.- Definición del servicio de Login con Retrofit
+5.- Definición del servicio de Login con Retrofit
 
 ``` java
 package com.certificatic.mobilebanking.retrofit;
@@ -56,7 +53,7 @@ public interface LoginService {
 }
 ```
 
-7.- Creación de Singleton para la conexión con Retrofit
+6.- Creación de Singleton para la conexión con Retrofit
 
 ``` java
 package com.certificatic.mobilebanking.retrofit;
@@ -96,7 +93,7 @@ public class LoginClient {
 
 ```
 
-8.- Create the GlobalContext class
+7.- Create the GlobalContext class
 
 ``` java
 package com.certificatic.mobilebanking.common;
@@ -127,7 +124,7 @@ public class GlobalContext extends Application{
 
 Add GlobalContext in AndroidManifest.xml
 
-9.- Validar usuario y contraseña desde MainActivity
+8.- Validar usuario y contraseña desde MainActivity
 ``` java
 package com.certificatic.mobilebanking.activities;
 
