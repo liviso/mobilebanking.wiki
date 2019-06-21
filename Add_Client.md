@@ -139,3 +139,94 @@
 
 </android.support.constraint.ConstraintLayout>
 ```
+
+2.- In ClientsActivity crear un método privado para mostrar un AlertDialog cuando el actionButton es presionado. 
+```java
+ private void showAlertDialog()
+    {
+        FloatingActionButton fab = (FloatingActionButton)findViewById(R.id.fab);
+        fab.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view)
+            {
+
+                AlertDialog.Builder mBuilder = new AlertDialog.Builder(ClientActivity.this);
+                cView = getLayoutInflater().inflate(R.layout.dialog_add_client, null);
+                mBuilder.setView(cView);
+                dialog = mBuilder.create();
+
+                dialog.show();
+                dialog.getWindow().setLayout(950, 1200);
+
+            }
+        });
+    }
+```
+
+3.- Agregar el método para agregar clientes en ClientesService.
+```java
+public interface ClientService {
+
+    @GET("/api/v1/cliente")
+    Call  <List<Client>> getClients();
+
+    @POST("/api/v1/cliente")
+    Call <Client> addClient(@Body Client client);
+}
+
+```
+4.- Crear un método privado para agregar un nuevo cliente.
+```java
+private void addClient(View view)
+    {
+        dialog.dismiss();
+
+        EditText nameEt = (EditText)cView.findViewById(R.id.nameEt);
+        EditText lastNameEt = (EditText)cView.findViewById(R.id.lastNameEt);
+        EditText ageEd = (EditText)cView.findViewById(R.id.ageEt);
+        EditText addressEt = (EditText)cView.findViewById(R.id.addressEt);
+        RadioGroup genderRg = (RadioGroup)cView.findViewById(R.id.genderRg);
+
+        int selectId = genderRg.getCheckedRadioButtonId();
+
+        RadioButton gender = (RadioButton)cView.findViewById(selectId);
+
+        Client client = new Client();
+        client.setNombre(nameEt.getText().toString());
+        client.setApellidos(lastNameEt.getText().toString());
+        client.setEdad(Integer.parseInt(ageEd.getText().toString()));
+        client.setDireccion(addressEt.getText().toString());
+        ClientResponseForAdd clientResponseForAdd = new ClientResponseForAdd();
+        client.setGenero(gender.getText().toString());
+        Call<Client> call = clientService.addClient(client);
+        call.enqueue(clientResponseForAdd);
+    }
+```
+
+5.- Crear una clase default para administrar la respuesta del servicio.
+```java
+ class ClientResponseForAdd implements Callback<Client>
+    {
+
+        @Override
+        public void onResponse(Call<Client> call, Response<Client> response)
+        {
+            if(response.code() == 200) {
+                Toast.makeText(ClientActivity.this, "Se agrego correctamente.", Toast.LENGTH_SHORT).show();
+                Client client = (Client)response.body();
+                clients.add(client);
+                clientAdapter = new ClientAdapter(ClientActivity.this, clients);
+                recyclerView.setAdapter(clientAdapter);
+            }
+
+        }
+
+
+
+        @Override
+        public void onFailure(Call<Client> call, Throwable t)
+        {
+            Toast.makeText(ClientActivity.this, "Error. Intente más tarde", Toast.LENGTH_SHORT).show();
+        }
+    }
+```
