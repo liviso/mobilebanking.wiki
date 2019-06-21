@@ -29,4 +29,4 @@
 ![](https://snag.gy/G3qBcI.jpg)
 
 15.- En la consola de Android se puede visualizar cuando se publican los resultados en el dashboard.
-![](https://snag.gy/03YdMu.jpg)
+![](https://snag.gy/15SiBG.jpg)
