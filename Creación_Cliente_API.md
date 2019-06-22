@@ -100,14 +100,15 @@ public class ClientResponse {
     private String sexo;
 }
 ```
-6.- Para visualizar los datos, necesitamos crear una clase que extienda de RecyclerView.Adapter.
-RecyclerView.ViewHolder representa la vista de nuestro RecyclerView
-RecyclerView.Adapter representa los datos que se mostrarán en el ViewHolder
+6.- Para administrar y mostrar los datos de nuestro RecyclerView necesitamos una clase que extienda RecyclerView.Adapter. Dentro de esta clase necesitamos RecyclerView.ViewHolder.
 
-Existen 3 métodos en RecyclerView.Adapter
-* RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType)
-* void onBindViewHolder(ProductViewHolder holder, int position)
-* int getItemCount()
+RecyclerView.ViewHolder representa las vistas de nuestro RecyclerView y RecyclerView.Adapter representa los datos que se mostrarán con el ViewHolder.
+
+Tenemos 3 métodos dentro de RecyclerView.Adapter que necesitamos.
+
+* RecyclerView.ViewHolder onCreateViewHolder (ViewGroup parent, int viewType): Este método devuelve una nueva instancia de nuestro ViewHolder.
+* void onBindViewHolder (ProductViewHolder holder, int position): Este método une los datos al titular de la vista.
+* int getItemCount () : Esto devuelve el tamaño de la lista.
 
 Crear una nueva clase "ClientAdapter" en el paquete de adapters.
 ```java
