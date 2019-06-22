@@ -8,7 +8,7 @@
 * [Creación de Login](./Login)
 * [Ciclos de vida de una Actividad](./Actividades_Ciclos_de_Vida)
 ### Consumo de API's
-* [GET Clientes](./Cliente_para_Login)
+* [Autenticación](./Cliente_para_Login)
 * [POST Agregar Clientes](./Add_Client)
 * [DELETE Eliminar Clientes](./Remove_Client)
 * [Creación de Logout MobileBanking](./Logout)
