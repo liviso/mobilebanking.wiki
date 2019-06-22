@@ -9,10 +9,11 @@
 * [Ciclos de vida de una Actividad](./Actividades_Ciclos_de_Vida)
 ### Consumo de API's
 * [Autenticación](./Cliente_para_Login)
+* [Creación de Logout MobileBanking](./Logout)
+* [GET Obtiene Clientes](./Creación_Cliente_API)
 * [POST Agregar Clientes](./Add_Client)
 * [DELETE Eliminar Clientes](./Remove_Client)
-* [Creación de Logout MobileBanking](./Logout)
-* [Creación del Cliente para Cards](./Creación_Cliente_API)
+
 ### Prueba tu App
 * [Configura tu dispositivo físico](./Configura_tu_dispositivo_físico)
 ### Generación de APK
