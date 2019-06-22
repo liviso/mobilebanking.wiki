@@ -1,4 +1,5 @@
 1.- Para eliminar a algún cliente del RecyclerView, es recomendable realizarlo desde ClientActivity con el objetivo de no mezclar lógica en nuestro ClientAdapter. ¿Cómo hacemos eso? 
+
 2.- Es necesario crear una interface.
 ```java
 package com.certificatic.mobilebanking.adapters;
